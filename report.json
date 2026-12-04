@@ -1,20 +1,39 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T04:11:33Z",
+  "generatedAt": "2026-12-04T04:08:05Z",
   "base": {
     "sha": "176ac3546b6889de55161e470eb414c90e05d44e"
   },
   "head": {
-    "sha": "176ac3546b6889de55161e470eb414c90e05d44e"
+    "sha": "77f7db43f7a8cf2e647b7f0df73db45763977522"
   },
   "summary": {
     "newRoles": 0,
     "removedRoles": 0,
-    "changedRoles": 0,
+    "changedRoles": 1,
     "readOnlyChanges": 0,
-    "needsReview": false
+    "needsReview": true
   },
   "newRoles": [],
   "removedRoles": [],
-  "changedRoles": []
+  "changedRoles": [
+    {
+      "templateId": "1981f584-96e9-4a6f-95b0-f522373f8fae",
+      "displayName": "Tenant Governance Administrator",
+      "inCatalog": true,
+      "currentPlane": "Control",
+      "currentLevel": "Privileged",
+      "isPrivileged": {
+        "old": true,
+        "new": true
+      },
+      "floorLevel": "Privileged",
+      "addedActions": [],
+      "removedActions": [
+        "microsoft.directory/crossTenantAccessPolicy/basic/update",
+        "microsoft.directory/crossTenantAccessPolicy/partners/create",
+        "microsoft.directory/crossTenantAccessPolicy/partners/delete"
+      ]
+    }
+  ]
 }
