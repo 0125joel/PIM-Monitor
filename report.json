@@ -1,16 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-15T04:10:43Z",
+  "generatedAt": "2026-12-16T04:08:55Z",
   "base": {
     "sha": "176ac3546b6889de55161e470eb414c90e05d44e"
   },
   "head": {
-    "sha": "77f7db43f7a8cf2e647b7f0df73db45763977522"
+    "sha": "e6ca35d82afc0e303150893f38157be89fc0aa28"
   },
   "summary": {
     "newRoles": 0,
     "removedRoles": 0,
-    "changedRoles": 1,
+    "changedRoles": 5,
     "readOnlyChanges": 0,
     "needsReview": true
   },
@@ -34,6 +34,66 @@
         "microsoft.directory/crossTenantAccessPolicy/partners/create",
         "microsoft.directory/crossTenantAccessPolicy/partners/delete"
       ]
+    },
+    {
+      "templateId": "1dae4b79-8aea-40ab-9ad0-30d3ab1fa9c1",
+      "displayName": "Resource Policy Evaluator",
+      "inCatalog": true,
+      "currentPlane": "Control",
+      "currentLevel": "Enterprise",
+      "isPrivileged": {
+        "old": false,
+        "new": true
+      },
+      "floorLevel": "Privileged",
+      "addedActions": [],
+      "removedActions": []
+    },
+    {
+      "templateId": "311877b7-9a2e-4337-81c2-068a250eaa22",
+      "displayName": "Resource Policy Reader",
+      "inCatalog": true,
+      "currentPlane": "Control",
+      "currentLevel": "Enterprise",
+      "isPrivileged": {
+        "old": false,
+        "new": true
+      },
+      "floorLevel": "Privileged",
+      "addedActions": [],
+      "removedActions": []
+    },
+    {
+      "templateId": "7698a772-787b-4ac8-901f-60d6b08affd2",
+      "displayName": "Cloud Device Administrator",
+      "inCatalog": true,
+      "currentPlane": "Management",
+      "currentLevel": "Privileged",
+      "isPrivileged": {
+        "old": true,
+        "new": true
+      },
+      "floorLevel": "Privileged",
+      "addedActions": [
+        "microsoft.directory/devices/extensionAttributeSet1/update",
+        "microsoft.directory/devices/extensionAttributeSet2/update",
+        "microsoft.directory/devices/extensionAttributeSet3/update"
+      ],
+      "removedActions": []
+    },
+    {
+      "templateId": "c0c46a03-c257-4f91-ab71-3c7e59c89d97",
+      "displayName": "Resource Policy Administrator",
+      "inCatalog": true,
+      "currentPlane": "Control",
+      "currentLevel": "Specialized",
+      "isPrivileged": {
+        "old": false,
+        "new": true
+      },
+      "floorLevel": "Privileged",
+      "addedActions": [],
+      "removedActions": []
     }
   ]
 }
