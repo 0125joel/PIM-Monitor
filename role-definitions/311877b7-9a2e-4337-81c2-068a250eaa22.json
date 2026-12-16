@@ -13,7 +13,7 @@
   "inheritsPermissionsFrom@odata.context": "https://graph.microsoft.com/beta/$metadata#roleManagement/directory/roleDefinitions('311877b7-9a2e-4337-81c2-068a250eaa22')/inheritsPermissionsFrom",
   "isBuiltIn": true,
   "isEnabled": true,
-  "isPrivileged": false,
+  "isPrivileged": true,
   "resourceScopes": [
     "/"
   ],
