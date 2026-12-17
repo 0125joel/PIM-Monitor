@@ -2777,7 +2777,7 @@
     },
     {
       "description": "Evaluate a specific resource policy against a supplied resource.",
-      "isPrivileged": false,
+      "isPrivileged": true,
       "name": "microsoft.directory/resourcePolicy/evaluatePolicy"
     },
     {
